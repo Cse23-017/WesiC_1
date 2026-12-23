@@ -1,0 +1,65 @@
+/* =============================================
+   CONTACT.CSS — Contact page styles only
+   base.css must be loaded before this file
+   ============================================= */
+
+/* ── Hero ── */
+.ct-hero { padding: 3.5rem 0; color: #fff; background: radial-gradient(circle at 85% 20%, #30323b 0%, var(--ink) 60%); }
+.ct-hero h1 { color: #fff; font-size: clamp(2.4rem, 5vw, 4rem); margin: 0 0 .8rem; }
+.ct-hero p { color: #cbd5e1; max-width: 36rem; margin: 0; }
+
+/* ── What happens next ── */
+.ct-steps-title { font-size: 2rem; margin: 0 0 1.2rem; }
+.ct-steps { list-style: none; margin: 0 0 3.5rem; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.ct-steps li { background: var(--ink); color: #cbd5e1; border-radius: .5rem; padding: 1.5rem 1.4rem; }
+.step-no { display: block; font-family: var(--head); font-weight: 700; font-size: 3.6rem; line-height: 1; color: transparent; -webkit-text-stroke: 2px var(--brand); margin-bottom: .5rem; }
+.ct-steps h3 { font-family: "Kaushan Script", "Brush Script MT", cursive; font-weight: 400; font-size: 1.6rem; color: #fff; margin: 0 0 .4rem; letter-spacing: 0; }
+.ct-steps p { margin: 0; }
+.ct-steps .time { color: var(--brand); font-weight: 600; }
+
+/* ── Layout ── */
+.ct-main { padding: 3.5rem 0 4.5rem; background: #fafafa; }
+.ct-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 3rem; align-items: start; }
+.ct-info h2, .ct-card h2 { font-size: 2rem; margin: 0 0 1.2rem; }
+
+/* ── Direct contact list ── */
+.ct-list { list-style: none; margin: 0; padding: 0; }
+.ct-list li { display: flex; gap: 1rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.ct-list i { flex: 0 0 46px; height: 46px; display: grid; place-items: center; border-radius: .5rem; background: var(--ink); color: var(--brand); font-size: 1.15rem; }
+.ct-list strong { display: block; color: var(--ink); }
+.ct-list a { color: var(--text); text-underline-offset: 3px; }
+.ct-list a:hover { color: var(--brand-dark); }
+
+/* ── Form ── */
+.ct-card { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--brand); border-radius: .5rem; padding: 2rem; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.field { margin-bottom: 1.1rem; }
+.field label { display: block; font-weight: 600; margin-bottom: .3rem; color: var(--ink); }
+.field input, .field select, .field textarea {
+  width: 100%; padding: .7rem .8rem; font: inherit; color: var(--text);
+  background: #fff; border: 1px solid #cbd5e1; border-radius: .4rem;
+}
+.field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid rgba(245, 163, 18, .45); border-color: var(--brand); }
+.field textarea { resize: vertical; }
+.counter { display: block; text-align: right; font-size: .85rem; color: var(--muted); margin-top: .2rem; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.consent { display: flex; gap: .6rem; align-items: flex-start; margin: .4rem 0 1.4rem; font-size: .95rem; }
+.consent input { margin-top: .3rem; accent-color: var(--brand-dark); }
+.consent a { color: var(--ink); font-weight: 600; }
+.ct-card .btn:disabled { opacity: .6; cursor: wait; }
+.form-status { margin: 1rem 0 0; font-weight: 600; }
+.form-status:empty { display: none; }
+.form-status.ok { color: #15803d; }
+.form-status.err { color: #b91c1c; }
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .ct-grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+@media (max-width: 760px) {
+  .ct-steps { grid-template-columns: 1fr; margin-bottom: 2.5rem; }
+}
+@media (max-width: 560px) {
+  .row { grid-template-columns: 1fr; gap: 0; }
+  .ct-card { padding: 1.4rem; }
+}

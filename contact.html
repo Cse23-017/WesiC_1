@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Wesi Creations | Get a Quote</title>
+  <meta name="description" content="Request a quote from Wesi Creations for construction, renovation or interior design projects in Botswana. Call, WhatsApp or send us a message." />
+  <link rel="canonical" href="https://wesicreations.co.bw/contact.html" />
+  <link rel="icon" type="image/png" href="Wesi Creations logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&family=Kaushan+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">
+      <img src="Wesi Creations logo.png" alt="Wesi Creations" class="logo-img" />
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><i class="fa-solid fa-bars"></i></button>
+    <nav id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="ct-hero">
+      <div class="container">
+        <h1>Tell us about your project.</h1>
+        <p>Send us the details and we will get back to you with a quote. For a faster answer, call or message us on WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="ct-main">
+      <div class="container">
+        <h2 class="ct-steps-title">What happens next</h2>
+        <!-- TODO: confirm the response time below is one you can keep -->
+        <ol class="ct-steps">
+          <li>
+            <span class="step-no">1</span>
+            <h3>Send your request</h3>
+            <p>Fill in the form below with your project type, location and a few details.</p>
+          </li>
+          <li>
+            <span class="step-no">2</span>
+            <h3>We get back to you</h3>
+            <p>Expect a reply <span class="time">within 1 business day</span> by phone, WhatsApp or email.</p>
+          </li>
+          <li>
+            <span class="step-no">3</span>
+            <h3>Receive your quote</h3>
+            <p>A tailored quote with timelines and transparent pricing.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="container ct-grid">
+        <aside class="ct-info">
+          <h2>Reach us directly</h2>
+          <ul class="ct-list">
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><div><strong>Call</strong><a href="tel:+26774561454">+267 74 561 454</a></div></li>
+            <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><div><strong>WhatsApp</strong><a href="https://wa.me/26774561454" target="_blank" rel="noopener">Start a chat</a></div></li>
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><div><strong>Where we work</strong><span>Projects across Botswana</span></div></li>
+            <!-- TODO: add business email, office address and working hours when confirmed -->
+          </ul>
+        </aside>
+
+        <div class="ct-card">
+          <h2>Request a quote</h2>
+          <form id="contactForm" novalidate>
+            <div class="row">
+              <div class="field">
+                <label for="from_name">Full name *</label>
+                <input type="text" id="from_name" name="from_name" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="reply_to">Email *</label>
+                <input type="email" id="reply_to" name="reply_to" autocomplete="email" required />
+              </div>
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="project_type">Project type *</label>
+                <select id="project_type" name="project_type" required>
+                  <option value="">Choose one</option>
+                  <option>New construction</option>
+                  <option>Renovation or remodelling</option>
+                  <option>Interior design</option>
+                  <option>Fit-out</option>
+                  <option>Roadworks or civil works</option>
+                  <option>Project management</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="location">Project location</label>
+              <input type="text" id="location" name="location" placeholder="Town or area" />
+            </div>
+            <div class="field">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" maxlength="1000" required></textarea>
+              <span class="counter" id="charCount">0 / 1000</span>
+            </div>
+            <!-- Spam trap: real visitors never see or fill this field -->
+            <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+            <label class="consent">
+              <input type="checkbox" name="consent" value="yes" required />
+              <span>I agree to my details being used to reply to this request, as described in the <a href="#privacy" data-privacy>Privacy Policy</a>.</span>
+            </label>
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Wesi Creations</h3>
+        <p>Delivering quality construction and interior design solutions across Botswana.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#privacy" data-privacy>Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Start a project</h4>
+        <p>Tell us what you want to build and we will send you a quote.</p>
+        <a href="contact.html" class="quote-button">Get a quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Chat with us</h4>
+        <p><a href="tel:+26774561454">+267 74 561 454</a></p>
+        <!-- Add Facebook / Instagram here once the real page links are ready -->
+        <div class="social-icons">
+          <a href="https://wa.me/26774561454" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Wesi Creations. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+  <script src="contact.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+  <script src="privacy-modal.js"></script>
+</body>
+</html>
