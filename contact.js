@@ -5,9 +5,9 @@
    ============================================= */
 (() => {
   const CONFIG = {
-    publicKey: 'YOUR_PUBLIC_KEY',     // Account > API keys
-    serviceId: 'YOUR_SERVICE_ID',     // Email Services
-    templateId: 'YOUR_TEMPLATE_ID'    // Email Templates
+    publicKey: 'CN5FOmYVREsVHwuJN',     // Account > API keys
+    serviceId: 'service_z4wlwoi',     // Email Services
+    templateId: 'template_elmzjec'    // Email Templates
   };
 
   const form = document.getElementById('contactForm');
