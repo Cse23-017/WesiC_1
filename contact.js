@@ -7,7 +7,7 @@
   const CONFIG = {
     publicKey: 'CN5FOmYVREsVHwuJN',     // Account > API keys
     serviceId: 'service_z4wlwoi',     // Email Services
-    templateId: 'template_elmzjec'    // Email Templates
+    templateId: 'template_emjx3t6'    // Email Templates
   };
 
   const form = document.getElementById('contactForm');
